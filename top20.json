@@ -12,7 +12,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 5380589,
+    "positive": 5380932,
     "negative": 0,
     "genres": [
       "액션",
@@ -46,7 +46,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1771073,
+    "positive": 1771082,
     "negative": 0,
     "genres": [
       "액션",
@@ -117,7 +117,7 @@
     "price_kr_formatted": "₩ 5,600",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 961001,
+    "positive": 961102,
     "negative": 0,
     "genres": [
       "캐주얼",
@@ -259,7 +259,7 @@
     "price_kr_formatted": "₩ 5,600",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 20510,
+    "positive": 22585,
     "negative": 0,
     "genres": [
       "어드벤처",
@@ -294,7 +294,7 @@
     "price_kr_formatted": "₩ 27,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 244738,
+    "positive": 244771,
     "negative": 0,
     "genres": [
       "인디",
@@ -358,13 +358,13 @@
     "is_free": true,
     "desc_kr": "톰 클랜시의 레인보우식스 시즈는 탁월한 계획과 기술이 승부를 좌우하는 전술적인 정예 팀 기반 슈팅 게임입니다.",
     "release_date": "2015년 12월 1일",
-    "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796294343",
+    "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796926598",
     "price_kr": 0,
     "price_kr_initial": 0,
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1261766,
+    "positive": 1261791,
     "negative": 0,
     "genres": [
       "액션",
@@ -372,12 +372,12 @@
     ],
     "metacritic": 0,
     "screenshots": [
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/95f0d691f313ccd1b913c1e9c016ffaf89bcd8af/ss_95f0d691f313ccd1b913c1e9c016ffaf89bcd8af.600x338.jpg?t=1796294343",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/7886f2e5f4ee37f7ff86527fdfdf122c58babcc3/ss_7886f2e5f4ee37f7ff86527fdfdf122c58babcc3.600x338.jpg?t=1796294343",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/8bfb6b56f2b976bc50f8086424172156457f396a/ss_8bfb6b56f2b976bc50f8086424172156457f396a.600x338.jpg?t=1796294343",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/707f4f200fe1b17ffc10dc16f9d5388ba5788645/ss_707f4f200fe1b17ffc10dc16f9d5388ba5788645.600x338.jpg?t=1796294343",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/2afc182aa90a5d5fbb4da1694120a8f84c7a6554/ss_2afc182aa90a5d5fbb4da1694120a8f84c7a6554.600x338.jpg?t=1796294343",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/517198b7a8008635b6127d64e141b509719ff510/ss_517198b7a8008635b6127d64e141b509719ff510.600x338.jpg?t=1796294343"
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/95f0d691f313ccd1b913c1e9c016ffaf89bcd8af/ss_95f0d691f313ccd1b913c1e9c016ffaf89bcd8af.600x338.jpg?t=1796926598",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/7886f2e5f4ee37f7ff86527fdfdf122c58babcc3/ss_7886f2e5f4ee37f7ff86527fdfdf122c58babcc3.600x338.jpg?t=1796926598",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/8bfb6b56f2b976bc50f8086424172156457f396a/ss_8bfb6b56f2b976bc50f8086424172156457f396a.600x338.jpg?t=1796926598",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/707f4f200fe1b17ffc10dc16f9d5388ba5788645/ss_707f4f200fe1b17ffc10dc16f9d5388ba5788645.600x338.jpg?t=1796926598",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/2afc182aa90a5d5fbb4da1694120a8f84c7a6554/ss_2afc182aa90a5d5fbb4da1694120a8f84c7a6554.600x338.jpg?t=1796926598",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/517198b7a8008635b6127d64e141b509719ff510/ss_517198b7a8008635b6127d64e141b509719ff510.600x338.jpg?t=1796926598"
     ],
     "pc_requirements": {
       "minimum": "<strong>최소:</strong><br><ul class=\"bb_ul\"><li><strong>운영 체제:</strong> Windows 10, Windows 11 (64-bit versions)<br></li><li><strong>프로세서:</strong> AMD Ryzen 3 3100 / Intel i3-8100<br></li><li><strong>메모리:</strong> 8 GB RAM<br></li><li><strong>그래픽:</strong> Nvidia GTX 1650 4GB / AMD RX 5500XT 4GB / Intel ARC A380 6GB<br></li><li><strong>DirectX:</strong> 버전 12<br></li><li><strong>네트워크:</strong> 초고속 인터넷 연결<br></li><li><strong>저장 공간:</strong> 65 GB 사용 가능 공간<br></li><li><strong>사운드카드:</strong> DirectX® 9.0c compatible sound card with latest drivers<br></li><li><strong>추가 사항:</strong> For an up-to-date list of supported chipsets, please visit the FAQ for this game on our support website. Game contains BattleEye anti-cheat technology.</li></ul>",
@@ -398,7 +398,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 440092,
+    "positive": 440135,
     "negative": 0,
     "genres": [
       "액션"
@@ -467,7 +467,7 @@
     "price_kr_formatted": "₩ 8,600",
     "price_kr_initial_formatted": "₩ 21,500",
     "discount": 60,
-    "positive": 703635,
+    "positive": 703683,
     "negative": 0,
     "genres": [
       "액션"
@@ -500,7 +500,7 @@
     "price_kr_formatted": "₩ 18,390",
     "price_kr_initial_formatted": "₩ 36,790",
     "discount": 50,
-    "positive": 244762,
+    "positive": 244847,
     "negative": 0,
     "genres": [
       "액션",
@@ -535,7 +535,7 @@
     "price_kr_formatted": "₩ 44,800",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 861953,
+    "positive": 861987,
     "negative": 0,
     "genres": [
       "액션"
@@ -563,12 +563,12 @@
     "desc_kr": "사이버펑크 2077은 권력과 돈, 끝없는 신체 개조에 집착하는 어두운 미래의 위험천만한 메갈로폴리스, '나이트 시티'를 배경으로 한 오픈 월드 액션 어드벤처 RPG입니다.",
     "release_date": "2020년 12월 9일",
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/26b96fa9c8af43189cbecbbc329ade29d9c9cf3e/header_koreana.jpg?t=1794474878",
-    "price_kr": 1980000,
+    "price_kr": 6600000,
     "price_kr_initial": 6600000,
-    "price_kr_formatted": "₩ 19,800",
-    "price_kr_initial_formatted": "₩ 66,000",
-    "discount": 70,
-    "positive": 924631,
+    "price_kr_formatted": "₩ 66,000",
+    "price_kr_initial_formatted": "",
+    "discount": 0,
+    "positive": 924776,
     "negative": 0,
     "genres": [
       "RPG"
@@ -601,7 +601,7 @@
     "price_kr_formatted": "₩ 73,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 891409,
+    "positive": 891678,
     "negative": 0,
     "genres": [
       "액션",
@@ -634,7 +634,7 @@
     "price_kr_formatted": "₩ 5,600",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 621778,
+    "positive": 621948,
     "negative": 0,
     "genres": [
       "액션",

@@ -10,7 +10,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 5380589,
+    "positive": 5380932,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
   },
@@ -25,7 +25,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1771073,
+    "positive": 1771082,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1796284799"
   },
@@ -55,7 +55,7 @@
     "price_kr_formatted": "₩ 5,600",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 961001,
+    "positive": 961102,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/header.jpg?t=1796771493"
   },
@@ -115,7 +115,7 @@
     "price_kr_formatted": "₩ 5,600",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 20510,
+    "positive": 22585,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796777147"
   },
@@ -130,7 +130,7 @@
     "price_kr_formatted": "₩ 27,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 244738,
+    "positive": 244771,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1787169309"
   },
@@ -160,9 +160,9 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1261766,
+    "positive": 1261791,
     "negative": 0,
-    "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796294343"
+    "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796926598"
   },
   {
     "appid": 1938090,
@@ -175,7 +175,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 440092,
+    "positive": 440135,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/00ee0d1f8e6f3d351695d0d70603afd3eecd68bf/header_koreana.jpg?t=1794591176"
   },
@@ -220,7 +220,7 @@
     "price_kr_formatted": "₩ 8,600",
     "price_kr_initial_formatted": "₩ 21,500",
     "discount": 60,
-    "positive": 703635,
+    "positive": 703683,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952"
   },
@@ -235,7 +235,7 @@
     "price_kr_formatted": "₩ 18,390",
     "price_kr_initial_formatted": "₩ 36,790",
     "discount": 50,
-    "positive": 244762,
+    "positive": 244847,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782"
   },
@@ -250,7 +250,7 @@
     "price_kr_formatted": "₩ 44,800",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 861953,
+    "positive": 861987,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/06c61657489da53924a64d0722afe6c7746b27b6/header_koreana.jpg?t=1796723888"
   },
@@ -260,12 +260,12 @@
     "name_kr": "Cyberpunk 2077",
     "ccu": 66567,
     "is_free": false,
-    "price_kr": 1980000,
+    "price_kr": 6600000,
     "price_kr_initial": 6600000,
-    "price_kr_formatted": "₩ 19,800",
-    "price_kr_initial_formatted": "₩ 66,000",
-    "discount": 70,
-    "positive": 924631,
+    "price_kr_formatted": "₩ 66,000",
+    "price_kr_initial_formatted": "",
+    "discount": 0,
+    "positive": 924776,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/26b96fa9c8af43189cbecbbc329ade29d9c9cf3e/header_koreana.jpg?t=1794474878"
   },
@@ -280,7 +280,7 @@
     "price_kr_formatted": "₩ 73,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 891409,
+    "positive": 891678,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961"
   },
@@ -295,7 +295,7 @@
     "price_kr_formatted": "₩ 5,600",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 621778,
+    "positive": 621948,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg?t=1775300400"
   },
@@ -325,7 +325,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 48933,
+    "positive": 48936,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372"
   },
@@ -355,7 +355,7 @@
     "price_kr_formatted": "₩ 15,500",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 432472,
+    "positive": 432508,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg?t=1731977365"
   },
@@ -365,12 +365,12 @@
     "name_kr": "Rust",
     "ccu": 103322,
     "is_free": false,
-    "price_kr": 4200000,
+    "price_kr": 2100000,
     "price_kr_initial": 4200000,
-    "price_kr_formatted": "₩ 42,000",
-    "price_kr_initial_formatted": "",
-    "discount": 0,
-    "positive": 1188586,
+    "price_kr_formatted": "₩ 21,000",
+    "price_kr_initial_formatted": "₩ 42,000",
+    "discount": 50,
+    "positive": 1188625,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981"
   },
@@ -385,7 +385,7 @@
     "price_kr_formatted": "₩ 16,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 910236,
+    "positive": 910269,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168"
   },
@@ -400,7 +400,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1908370,
+    "positive": 1908414,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725"
   },
@@ -415,7 +415,7 @@
     "price_kr_formatted": "₩ 11,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1254694,
+    "positive": 1254737,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1792530636"
   },
@@ -430,7 +430,7 @@
     "price_kr_formatted": "₩ 69,800",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 158385,
+    "positive": 158449,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976"
   },
@@ -460,7 +460,7 @@
     "price_kr_formatted": "₩ 80,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 18022,
+    "positive": 18105,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1796407205"
   },
@@ -475,7 +475,7 @@
     "price_kr_formatted": "₩ 27,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 800947,
+    "positive": 800988,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1796640432"
   },
@@ -520,7 +520,7 @@
     "price_kr_formatted": "₩ 80,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 307785,
+    "positive": 307807,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1796745552"
   },
@@ -535,7 +535,7 @@
     "price_kr_formatted": "₩ 11,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 829355,
+    "positive": 829390,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214"
   },
@@ -550,7 +550,7 @@
     "price_kr_formatted": "₩ 60,900",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 315206,
+    "positive": 315251,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673"
   },
@@ -565,7 +565,7 @@
     "price_kr_formatted": "₩ 15,900",
     "price_kr_initial_formatted": "₩ 26,500",
     "discount": 40,
-    "positive": 382289,
+    "positive": 382351,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497"
   },
@@ -580,7 +580,7 @@
     "price_kr_formatted": "₩ 15,500",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 383499,
+    "positive": 383506,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/51e5f44e4e38ce02a985687df4fdc8feb678219b/header.jpg?t=1793044716"
   },
@@ -595,9 +595,9 @@
     "price_kr_formatted": "₩ 22,400",
     "price_kr_initial_formatted": "₩ 44,800",
     "discount": 50,
-    "positive": 47382,
+    "positive": 47456,
     "negative": 0,
-    "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/59540a62f39b1cc4ec4fed371a1152507f168693/header_koreana.jpg?t=1796761588"
+    "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/59540a62f39b1cc4ec4fed371a1152507f168693/header_koreana.jpg?t=1796939866"
   },
   {
     "appid": 2272360,
@@ -610,7 +610,7 @@
     "price_kr_formatted": "₩ 67,700",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 11222,
+    "positive": 11384,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796889810"
   },
@@ -625,7 +625,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 198183,
+    "positive": 198182,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/5857b2eed59cad31bea023c1b59fbb7c7064e222/header.jpg?t=1796268728"
   },
@@ -640,7 +640,7 @@
     "price_kr_formatted": "₩ 66,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 771112,
+    "positive": 771174,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040"
   },
@@ -650,12 +650,12 @@
     "name_kr": "R.E.P.O.",
     "ccu": 24170,
     "is_free": false,
-    "price_kr": 1070000,
+    "price_kr": 695000,
     "price_kr_initial": 1070000,
-    "price_kr_formatted": "₩ 10,700",
-    "price_kr_initial_formatted": "",
-    "discount": 0,
-    "positive": 359787,
+    "price_kr_formatted": "₩ 6,950",
+    "price_kr_initial_formatted": "₩ 10,700",
+    "discount": 35,
+    "positive": 359827,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897"
   },
@@ -670,7 +670,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 436268,
+    "positive": 436272,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/3abd9ab079c8896a4762dbe34a853d89b7f704df/header_alt_assets_17.jpg?t=1791210513"
   },
@@ -700,7 +700,7 @@
     "price_kr_formatted": "₩ 55,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 333501,
+    "positive": 333555,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1795531455"
   },
@@ -715,7 +715,7 @@
     "price_kr_formatted": "₩ 27,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 405426,
+    "positive": 405489,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1792417797"
   },
@@ -740,12 +740,12 @@
     "name_kr": "WARDOGS",
     "ccu": 41485,
     "is_free": false,
-    "price_kr": 4727000,
+    "price_kr": 3782000,
     "price_kr_initial": 4727000,
-    "price_kr_formatted": "₩ 47,270",
-    "price_kr_initial_formatted": "",
-    "discount": 0,
-    "positive": 190128,
+    "price_kr_formatted": "₩ 37,820",
+    "price_kr_initial_formatted": "₩ 47,270",
+    "discount": 20,
+    "positive": 190227,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/59d4daf753bd5d982e6675f7eee363bc817c574e/header.jpg?t=1794488577"
   },
@@ -775,7 +775,7 @@
     "price_kr_formatted": "₩ 16,120",
     "price_kr_initial_formatted": "₩ 21,500",
     "discount": 25,
-    "positive": 404076,
+    "positive": 404347,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736"
   },
@@ -790,7 +790,7 @@
     "price_kr_formatted": "₩ 10,500",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1105396,
+    "positive": 1105446,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg?t=1796661749"
   },
@@ -805,7 +805,7 @@
     "price_kr_formatted": "₩ 45,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 226251,
+    "positive": 226274,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg?t=1786648247"
   },
@@ -835,7 +835,7 @@
     "price_kr_formatted": "₩ 69,800",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 3930,
+    "positive": 3954,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149"
   },
@@ -850,7 +850,7 @@
     "price_kr_formatted": "₩ 19,900",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 46600,
+    "positive": 46632,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/837d8597c8e8f6c8f75c4b35fc435d780803a922/header.jpg?t=1796807780"
   },
@@ -865,7 +865,7 @@
     "price_kr_formatted": "₩ 22,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 105930,
+    "positive": 105955,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405690/2d96aa1b06e453cd62dae9029d412f19e61932c3/header.jpg?t=1789751159"
   },
@@ -880,7 +880,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 83520,
+    "positive": 83522,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1796320862"
   },
@@ -890,12 +890,12 @@
     "name_kr": "Warhammer 40,000: Darktide",
     "ccu": 27117,
     "is_free": false,
-    "price_kr": 1100000,
+    "price_kr": 4400000,
     "price_kr_initial": 4400000,
-    "price_kr_formatted": "₩ 11,000",
-    "price_kr_initial_formatted": "₩ 44,000",
-    "discount": 75,
-    "positive": 111331,
+    "price_kr_formatted": "₩ 44,000",
+    "price_kr_initial_formatted": "",
+    "discount": 0,
+    "positive": 111352,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ac845891f8918f8e8aade533c5f26cd5d2e3cdf9/header_alt_assets_22.jpg?t=1796672718"
   },
@@ -910,7 +910,7 @@
     "price_kr_formatted": "₩ 15,050",
     "price_kr_initial_formatted": "₩ 21,500",
     "discount": 30,
-    "positive": 689556,
+    "positive": 689568,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/b43d958e243f086ae7c1903d17e30cc9edd0baaa/header_alt_assets_15.jpg?t=1796737201"
   },
@@ -925,7 +925,7 @@
     "price_kr_formatted": "₩ 64,800",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 843240,
+    "positive": 843247,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043"
   },
@@ -940,7 +940,7 @@
     "price_kr_formatted": "₩ 14,500",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 356921,
+    "positive": 356971,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/header.jpg?t=1782123772"
   },
@@ -955,7 +955,7 @@
     "price_kr_formatted": "₩ 22,400",
     "price_kr_initial_formatted": "₩ 44,800",
     "discount": 50,
-    "positive": 52543,
+    "positive": 52547,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg?t=1796690763"
   },
@@ -970,7 +970,7 @@
     "price_kr_formatted": "₩ 32,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 503953,
+    "positive": 503970,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/df65cafab20dae97a243c7cc988e8bf959e4b906/header.jpg?t=1791544831"
   },
@@ -1000,7 +1000,7 @@
     "price_kr_formatted": "₩ 10,500",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 44846,
+    "positive": 44860,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366800/463c14a051af6092c30f8fa083c2d7454fb2dab3/header_koreana.jpg?t=1796511671"
   },
@@ -1015,7 +1015,7 @@
     "price_kr_formatted": "₩ 79,800",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 103765,
+    "positive": 103787,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/dc8c726b556e7721c4307e6734a7a573adc1c0e0/header_alt_assets_6.jpg?t=1796918830"
   },
@@ -1030,7 +1030,7 @@
     "price_kr_formatted": "₩ 22,400",
     "price_kr_initial_formatted": "₩ 32,000",
     "discount": 30,
-    "positive": 432104,
+    "positive": 432132,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796374668"
   },
@@ -1040,12 +1040,12 @@
     "name_kr": "The Witcher 3: Wild Hunt — Remastered",
     "ccu": 22759,
     "is_free": false,
-    "price_kr": 2196000,
+    "price_kr": 5490000,
     "price_kr_initial": 5490000,
-    "price_kr_formatted": "₩ 21,960",
-    "price_kr_initial_formatted": "₩ 54,900",
-    "discount": 60,
-    "positive": 868737,
+    "price_kr_formatted": "₩ 54,900",
+    "price_kr_initial_formatted": "",
+    "discount": 0,
+    "positive": 868769,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg?t=1793900434"
   },
@@ -1060,7 +1060,7 @@
     "price_kr_formatted": "₩ 14,680",
     "price_kr_initial_formatted": "₩ 36,700",
     "discount": 60,
-    "positive": 216956,
+    "positive": 216966,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/1e6f264ef2f81aa8c323cb9deba1cc4764a52488/header_alt_assets_30.jpg?t=1796824871"
   },
@@ -1075,9 +1075,9 @@
     "price_kr_formatted": "₩ 12,600",
     "price_kr_initial_formatted": "₩ 42,000",
     "discount": 70,
-    "positive": 107776,
+    "positive": 107821,
     "negative": 0,
-    "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/5db73c4b8d5c7095b112804e20ed08bfb070adfd/header_alt_assets_5.jpg?t=1796657607"
+    "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/5db73c4b8d5c7095b112804e20ed08bfb070adfd/header_alt_assets_5.jpg?t=1796927319"
   },
   {
     "appid": 4162040,
@@ -1105,7 +1105,7 @@
     "price_kr_formatted": "₩ 34,350",
     "price_kr_initial_formatted": "₩ 45,800",
     "discount": 25,
-    "positive": 205924,
+    "positive": 205945,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796260696"
   },
@@ -1135,7 +1135,7 @@
     "price_kr_formatted": "₩ 65,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 278543,
+    "positive": 278547,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg?t=1792718069"
   },
@@ -1150,7 +1150,7 @@
     "price_kr_formatted": "₩ 37,500",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 213355,
+    "positive": 213366,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header.jpg?t=1782756789"
   },
@@ -1180,7 +1180,7 @@
     "price_kr_formatted": "₩ 59,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 392258,
+    "positive": 392280,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745"
   },
@@ -1210,7 +1210,7 @@
     "price_kr_formatted": "₩ 16,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 31795,
+    "positive": 31866,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1796732691"
   },
@@ -1240,7 +1240,7 @@
     "price_kr_formatted": "₩ 24,800",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 42993,
+    "positive": 43004,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2300320/c2a205133d23cd24faf3c152d972a1d0177661b8/header.jpg?t=1793106374"
   },
@@ -1270,7 +1270,7 @@
     "price_kr_formatted": "₩ 53,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 271551,
+    "positive": 271555,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284"
   },
@@ -1285,7 +1285,7 @@
     "price_kr_formatted": "₩ 60,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 109200,
+    "positive": 109209,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/header.jpg?t=1795791045"
   },
@@ -1300,7 +1300,7 @@
     "price_kr_formatted": "₩ 20,500",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 138596,
+    "positive": 138607,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244210/header.jpg?t=1793288663"
   },
@@ -1315,7 +1315,7 @@
     "price_kr_formatted": "₩ 69,800",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 178755,
+    "positive": 178779,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677"
   },
@@ -1345,7 +1345,7 @@
     "price_kr_formatted": "₩ 36,500",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 161871,
+    "positive": 161892,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813780/header.jpg?t=1790623375"
   },
@@ -1360,7 +1360,7 @@
     "price_kr_formatted": "₩ 24,000",
     "price_kr_initial_formatted": "₩ 60,000",
     "discount": 60,
-    "positive": 234657,
+    "positive": 234669,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1764252300"
   },
@@ -1405,7 +1405,7 @@
     "price_kr_formatted": "₩ 8,250",
     "price_kr_initial_formatted": "₩ 16,500",
     "discount": 50,
-    "positive": 512449,
+    "positive": 512545,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684"
   },
@@ -1450,7 +1450,7 @@
     "price_kr_formatted": "₩ 5,600",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 116679,
+    "positive": 116686,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/f98281910016f8924be37cce3d4b119f5223a358/header.jpg?t=1796270201"
   },
@@ -1465,7 +1465,7 @@
     "price_kr_formatted": "₩ 8,400",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 321074,
+    "positive": 321100,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/31bac6b2eccf09b368f5e95ce510bae2baf3cfcd/header.jpg?t=1792684718"
   },
@@ -1480,7 +1480,7 @@
     "price_kr_formatted": "₩ 25,850",
     "price_kr_initial_formatted": "₩ 47,000",
     "discount": 45,
-    "positive": 282577,
+    "positive": 282596,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623"
   },
@@ -1495,7 +1495,7 @@
     "price_kr_formatted": "₩ 44,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 224102,
+    "positive": 224117,
     "negative": 0,
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_koreana.jpg?t=1777395376"
   }
