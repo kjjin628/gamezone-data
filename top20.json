@@ -12,7 +12,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 5384072,
+    "positive": 5384471,
     "negative": 0,
     "genres": [
       "액션",
@@ -81,7 +81,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1771202,
+    "positive": 1771208,
     "negative": 0,
     "genres": [
       "액션",
@@ -117,7 +117,7 @@
     "price_kr_formatted": "₩ 5,600",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 961923,
+    "positive": 962001,
     "negative": 0,
     "genres": [
       "캐주얼",
@@ -259,7 +259,7 @@
     "price_kr_formatted": "₩ 27,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 245192,
+    "positive": 245237,
     "negative": 0,
     "genres": [
       "인디",
@@ -289,12 +289,12 @@
     "desc_kr": "할로우 나이트: 실크송에서 광활하고 저주받은 왕국을 탐험하세요! 실크와 노래가 지배하는 땅의 정상에 오르며 탐험하고, 싸우고, 살아남으세요.",
     "release_date": "2025년 9월 4일",
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
-    "price_kr": 1612000,
+    "price_kr": 2150000,
     "price_kr_initial": 2150000,
-    "price_kr_formatted": "₩ 16,120",
-    "price_kr_initial_formatted": "₩ 21,500",
-    "discount": 25,
-    "positive": 409262,
+    "price_kr_formatted": "₩ 21,500",
+    "price_kr_initial_formatted": "",
+    "discount": 0,
+    "positive": 409571,
     "negative": 0,
     "genres": [
       "액션",
@@ -329,7 +329,7 @@
     "price_kr_formatted": "₩ 5,600",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 38688,
+    "positive": 40102,
     "negative": 0,
     "genres": [
       "어드벤처",
@@ -364,7 +364,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1261989,
+    "positive": 1261995,
     "negative": 0,
     "genres": [
       "액션",
@@ -434,7 +434,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 440518,
+    "positive": 440560,
     "negative": 0,
     "genres": [
       "액션"
@@ -502,7 +502,7 @@
     "price_kr_formatted": "₩ 18,390",
     "price_kr_initial_formatted": "₩ 36,790",
     "discount": 50,
-    "positive": 245971,
+    "positive": 246082,
     "negative": 0,
     "genres": [
       "액션",
@@ -577,7 +577,7 @@
     "price_kr_formatted": "₩ 8,600",
     "price_kr_initial_formatted": "₩ 21,500",
     "discount": 60,
-    "positive": 704105,
+    "positive": 704146,
     "negative": 0,
     "genres": [
       "액션"
@@ -610,7 +610,7 @@
     "price_kr_formatted": "₩ 5,600",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 622926,
+    "positive": 622975,
     "negative": 0,
     "genres": [
       "액션",
