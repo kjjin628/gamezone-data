@@ -12,7 +12,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 5385910,
+    "positive": 5386103,
     "negative": 0,
     "genres": [
       "액션",
@@ -81,7 +81,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1771247,
+    "positive": 1771258,
     "negative": 0,
     "genres": [
       "액션",
@@ -117,7 +117,7 @@
     "price_kr_formatted": "₩ 5,600",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 962248,
+    "positive": 962280,
     "negative": 0,
     "genres": [
       "캐주얼",
@@ -259,7 +259,7 @@
     "price_kr_formatted": "₩ 27,000",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 245401,
+    "positive": 245414,
     "negative": 0,
     "genres": [
       "인디",
@@ -294,7 +294,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1262129,
+    "positive": 1262133,
     "negative": 0,
     "genres": [
       "액션",
@@ -322,7 +322,7 @@
     "is_free": true,
     "desc_kr": "War Thunder는 제 2차 세계대전부터 현대전까지의 항공기, 전차, 함선, 헬리콥터를 플레이 할 수 있는 온라인 게임 역사상 가장 거대한 스케일과 광범위한 크로스 플랫폼 기능을 자랑하는 밀리터리 MMO 게임입니다. 지금 게임에 참여하셔서 War Thunder가 제공하는 지상, 공중, 해상의 거대한 전장 서사시에 직접 참여해보세요.",
     "release_date": "2013년 8월 15일",
-    "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/09150b32d79fc827c2d24bc7ee200748a3c1e43e/header.jpg?t=1795793702",
+    "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1797412150",
     "price_kr": 0,
     "price_kr_initial": 0,
     "price_kr_formatted": "",
@@ -338,12 +338,12 @@
     ],
     "metacritic": 81,
     "screenshots": [
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/33d8e5aba677bb107c838e2abaff51289fbc4035/ss_33d8e5aba677bb107c838e2abaff51289fbc4035.600x338.jpg?t=1795793702",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/d53df86e4cd55fdae0a5977d01d2307390698cfa/ss_d53df86e4cd55fdae0a5977d01d2307390698cfa.600x338.jpg?t=1795793702",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/cfd07056413ebe7346de22676b56e7f56304b26f/ss_cfd07056413ebe7346de22676b56e7f56304b26f.600x338.jpg?t=1795793702",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/4b2f5a60bb5294b69ac3586a13dac61409a252d6/ss_4b2f5a60bb5294b69ac3586a13dac61409a252d6.600x338.jpg?t=1795793702",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/f8cc0f426b22376f8d94bd624c215d2049a1a217/ss_f8cc0f426b22376f8d94bd624c215d2049a1a217.600x338.jpg?t=1795793702",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/1828de9c706a2e2ec2b34b118dcb2e7df5a4caa7/ss_1828de9c706a2e2ec2b34b118dcb2e7df5a4caa7.600x338.jpg?t=1795793702"
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/de6d75a09c3cd2a91ae9d6aadded27206ca1808b/ss_de6d75a09c3cd2a91ae9d6aadded27206ca1808b.600x338.jpg?t=1797412150",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/daeda92c32f35b4904b01e6d4b397914855e8546/ss_daeda92c32f35b4904b01e6d4b397914855e8546.600x338.jpg?t=1797412150",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/2b6c820e2a49d38b1de82d96e369b861319c057f/ss_2b6c820e2a49d38b1de82d96e369b861319c057f.600x338.jpg?t=1797412150",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/33d8e5aba677bb107c838e2abaff51289fbc4035/ss_33d8e5aba677bb107c838e2abaff51289fbc4035.600x338.jpg?t=1797412150",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/d53df86e4cd55fdae0a5977d01d2307390698cfa/ss_d53df86e4cd55fdae0a5977d01d2307390698cfa.600x338.jpg?t=1797412150",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/cfd07056413ebe7346de22676b56e7f56304b26f/ss_cfd07056413ebe7346de22676b56e7f56304b26f.600x338.jpg?t=1797412150"
     ],
     "pc_requirements": {
       "minimum": "<strong>최소:</strong><br><ul class=\"bb_ul\"><li><strong>운영 체제:</strong> Windows 10 (64bit)<br></li><li><strong>프로세서:</strong> Dual-Core 2.2 GHz<br></li><li><strong>메모리:</strong> 4 GB RAM<br></li><li><strong>그래픽:</strong> DirectX 11 level video card: AMD Radeon 77XX / NVIDIA GeForce GTX 660. The minimum supported resolution for the game is 720p.<br></li><li><strong>DirectX:</strong> 버전 11<br></li><li><strong>네트워크:</strong> 초고속 인터넷 연결<br></li><li><strong>저장 공간:</strong> 70 GB 사용 가능 공간<br></li><li><strong>VR 지원:</strong> SteamVR. Keyboard or gamepad required</li></ul>",
@@ -399,7 +399,7 @@
     "price_kr_formatted": "₩ 21,500",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 410404,
+    "positive": 410471,
     "negative": 0,
     "genres": [
       "액션",
@@ -434,7 +434,7 @@
     "price_kr_formatted": "₩ 5,600",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 43928,
+    "positive": 44260,
     "negative": 0,
     "genres": [
       "어드벤처",
@@ -469,7 +469,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 440706,
+    "positive": 440716,
     "negative": 0,
     "genres": [
       "액션"
@@ -502,7 +502,7 @@
     "price_kr_formatted": "₩ 8,600",
     "price_kr_initial_formatted": "₩ 21,500",
     "discount": 60,
-    "positive": 704329,
+    "positive": 704349,
     "negative": 0,
     "genres": [
       "액션"
@@ -575,7 +575,7 @@
     "price_kr_formatted": "₩ 5,600",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 623274,
+    "positive": 623295,
     "negative": 0,
     "genres": [
       "액션",
@@ -609,7 +609,7 @@
     "price_kr_formatted": "₩ 18,390",
     "price_kr_initial_formatted": "₩ 36,790",
     "discount": 50,
-    "positive": 246465,
+    "positive": 246494,
     "negative": 0,
     "genres": [
       "액션",
