@@ -12,7 +12,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 5393469,
+    "positive": 5393688,
     "negative": 0,
     "genres": [
       "액션",
@@ -46,7 +46,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 14395,
+    "positive": 14394,
     "negative": 0,
     "genres": [
       "액션",
@@ -81,7 +81,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1771460,
+    "positive": 1771474,
     "negative": 0,
     "genres": [
       "액션",
@@ -117,7 +117,7 @@
     "price_kr_formatted": "₩ 4,480",
     "price_kr_initial_formatted": "₩ 5,600",
     "discount": 20,
-    "positive": 963793,
+    "positive": 963857,
     "negative": 0,
     "genres": [
       "캐주얼",
@@ -252,14 +252,14 @@
     "name_kr": "Slay the Spire 2",
     "is_free": false,
     "desc_kr": "로그라이크 덱 빌딩 게임의 상징이 돌아왔습니다! 슬레이 더 스파이어 2에서 독창적인 덱을 만들고, 괴이한 생명체들과 조우하며, 엄청난 힘을 가진 유물을 발견하세요.",
-    "release_date": "2026년 3월 5일",
+    "release_date": "2026년 3월 6일",
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
     "price_kr": 2160000,
     "price_kr_initial": 2700000,
     "price_kr_formatted": "₩ 21,600",
     "price_kr_initial_formatted": "₩ 27,000",
     "discount": 20,
-    "positive": 246301,
+    "positive": 246339,
     "negative": 0,
     "genres": [
       "인디",
@@ -288,7 +288,7 @@
     "is_free": true,
     "desc_kr": "War Thunder는 제 2차 세계대전부터 현대전까지의 항공기, 전차, 함선, 헬리콥터를 플레이 할 수 있는 온라인 게임 역사상 가장 거대한 스케일과 광범위한 크로스 플랫폼 기능을 자랑하는 밀리터리 MMO 게임입니다. 지금 게임에 참여하셔서 War Thunder가 제공하는 지상, 공중, 해상의 거대한 전장 서사시에 직접 참여해보세요.",
     "release_date": "2013년 8월 15일",
-    "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1797412150",
+    "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798023459",
     "price_kr": 0,
     "price_kr_initial": 0,
     "price_kr_formatted": "",
@@ -304,12 +304,12 @@
     ],
     "metacritic": 81,
     "screenshots": [
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/de6d75a09c3cd2a91ae9d6aadded27206ca1808b/ss_de6d75a09c3cd2a91ae9d6aadded27206ca1808b.600x338.jpg?t=1797412150",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/daeda92c32f35b4904b01e6d4b397914855e8546/ss_daeda92c32f35b4904b01e6d4b397914855e8546.600x338.jpg?t=1797412150",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/2b6c820e2a49d38b1de82d96e369b861319c057f/ss_2b6c820e2a49d38b1de82d96e369b861319c057f.600x338.jpg?t=1797412150",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/33d8e5aba677bb107c838e2abaff51289fbc4035/ss_33d8e5aba677bb107c838e2abaff51289fbc4035.600x338.jpg?t=1797412150",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/d53df86e4cd55fdae0a5977d01d2307390698cfa/ss_d53df86e4cd55fdae0a5977d01d2307390698cfa.600x338.jpg?t=1797412150",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/cfd07056413ebe7346de22676b56e7f56304b26f/ss_cfd07056413ebe7346de22676b56e7f56304b26f.600x338.jpg?t=1797412150"
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/de6d75a09c3cd2a91ae9d6aadded27206ca1808b/ss_de6d75a09c3cd2a91ae9d6aadded27206ca1808b.600x338.jpg?t=1798023459",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/daeda92c32f35b4904b01e6d4b397914855e8546/ss_daeda92c32f35b4904b01e6d4b397914855e8546.600x338.jpg?t=1798023459",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/2b6c820e2a49d38b1de82d96e369b861319c057f/ss_2b6c820e2a49d38b1de82d96e369b861319c057f.600x338.jpg?t=1798023459",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/33d8e5aba677bb107c838e2abaff51289fbc4035/ss_33d8e5aba677bb107c838e2abaff51289fbc4035.600x338.jpg?t=1798023459",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/d53df86e4cd55fdae0a5977d01d2307390698cfa/ss_d53df86e4cd55fdae0a5977d01d2307390698cfa.600x338.jpg?t=1798023459",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/cfd07056413ebe7346de22676b56e7f56304b26f/ss_cfd07056413ebe7346de22676b56e7f56304b26f.600x338.jpg?t=1798023459"
     ],
     "pc_requirements": {
       "minimum": "<strong>최소:</strong><br><ul class=\"bb_ul\"><li><strong>운영 체제:</strong> Windows 10 (64bit)<br></li><li><strong>프로세서:</strong> Dual-Core 2.2 GHz<br></li><li><strong>메모리:</strong> 4 GB RAM<br></li><li><strong>그래픽:</strong> DirectX 11 level video card: AMD Radeon 77XX / NVIDIA GeForce GTX 660. The minimum supported resolution for the game is 720p.<br></li><li><strong>DirectX:</strong> 버전 11<br></li><li><strong>네트워크:</strong> 초고속 인터넷 연결<br></li><li><strong>저장 공간:</strong> 70 GB 사용 가능 공간<br></li><li><strong>VR 지원:</strong> SteamVR. Keyboard or gamepad required</li></ul>",
@@ -330,7 +330,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1262694,
+    "positive": 1262709,
     "negative": 0,
     "genres": [
       "액션",
@@ -404,7 +404,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 441737,
+    "positive": 441763,
     "negative": 0,
     "genres": [
       "액션"
@@ -437,7 +437,7 @@
     "price_kr_formatted": "₩ 2,800",
     "price_kr_initial_formatted": "₩ 5,600",
     "discount": 50,
-    "positive": 624982,
+    "positive": 625042,
     "negative": 0,
     "genres": [
       "액션",
@@ -471,7 +471,7 @@
     "price_kr_formatted": "₩ 8,600",
     "price_kr_initial_formatted": "₩ 21,500",
     "discount": 60,
-    "positive": 705154,
+    "positive": 705194,
     "negative": 0,
     "genres": [
       "액션"
@@ -504,7 +504,7 @@
     "price_kr_formatted": "₩ 9,600",
     "price_kr_initial_formatted": "₩ 16,000",
     "discount": 40,
-    "positive": 912767,
+    "positive": 912870,
     "negative": 0,
     "genres": [
       "인디",
@@ -574,7 +574,7 @@
     "price_kr_formatted": "₩ 21,000",
     "price_kr_initial_formatted": "₩ 42,000",
     "discount": 50,
-    "positive": 1191982,
+    "positive": 1192068,
     "negative": 0,
     "genres": [
       "액션",
@@ -611,7 +611,7 @@
     "price_kr_formatted": "₩ 5,500",
     "price_kr_initial_formatted": "₩ 11,000",
     "discount": 50,
-    "positive": 1256652,
+    "positive": 1256697,
     "negative": 0,
     "genres": [
       "액션",
