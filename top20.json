@@ -12,7 +12,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 5393688,
+    "positive": 5394339,
     "negative": 0,
     "genres": [
       "액션",
@@ -46,7 +46,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 14394,
+    "positive": 14395,
     "negative": 0,
     "genres": [
       "액션",
@@ -81,7 +81,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1771474,
+    "positive": 1771480,
     "negative": 0,
     "genres": [
       "액션",
@@ -117,7 +117,7 @@
     "price_kr_formatted": "₩ 4,480",
     "price_kr_initial_formatted": "₩ 5,600",
     "discount": 20,
-    "positive": 963857,
+    "positive": 963935,
     "negative": 0,
     "genres": [
       "캐주얼",
@@ -252,14 +252,14 @@
     "name_kr": "Slay the Spire 2",
     "is_free": false,
     "desc_kr": "로그라이크 덱 빌딩 게임의 상징이 돌아왔습니다! 슬레이 더 스파이어 2에서 독창적인 덱을 만들고, 괴이한 생명체들과 조우하며, 엄청난 힘을 가진 유물을 발견하세요.",
-    "release_date": "2026년 3월 6일",
+    "release_date": "2026년 3월 5일",
     "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
     "price_kr": 2160000,
     "price_kr_initial": 2700000,
     "price_kr_formatted": "₩ 21,600",
     "price_kr_initial_formatted": "₩ 27,000",
     "discount": 20,
-    "positive": 246339,
+    "positive": 246394,
     "negative": 0,
     "genres": [
       "인디",
@@ -330,7 +330,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1262709,
+    "positive": 1262723,
     "negative": 0,
     "genres": [
       "액션",
@@ -404,7 +404,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 441763,
+    "positive": 441807,
     "negative": 0,
     "genres": [
       "액션"
@@ -437,7 +437,7 @@
     "price_kr_formatted": "₩ 2,800",
     "price_kr_initial_formatted": "₩ 5,600",
     "discount": 50,
-    "positive": 625042,
+    "positive": 625180,
     "negative": 0,
     "genres": [
       "액션",
@@ -471,7 +471,7 @@
     "price_kr_formatted": "₩ 8,600",
     "price_kr_initial_formatted": "₩ 21,500",
     "discount": 60,
-    "positive": 705194,
+    "positive": 705247,
     "negative": 0,
     "genres": [
       "액션"
@@ -504,7 +504,7 @@
     "price_kr_formatted": "₩ 9,600",
     "price_kr_initial_formatted": "₩ 16,000",
     "discount": 40,
-    "positive": 912870,
+    "positive": 912945,
     "negative": 0,
     "genres": [
       "인디",
@@ -574,7 +574,7 @@
     "price_kr_formatted": "₩ 21,000",
     "price_kr_initial_formatted": "₩ 42,000",
     "discount": 50,
-    "positive": 1192068,
+    "positive": 1192196,
     "negative": 0,
     "genres": [
       "액션",
@@ -611,7 +611,7 @@
     "price_kr_formatted": "₩ 5,500",
     "price_kr_initial_formatted": "₩ 11,000",
     "discount": 50,
-    "positive": 1256697,
+    "positive": 1256778,
     "negative": 0,
     "genres": [
       "액션",
