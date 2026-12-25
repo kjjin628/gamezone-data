@@ -12,7 +12,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 5395534,
+    "positive": 5395850,
     "negative": 0,
     "genres": [
       "액션",
@@ -81,7 +81,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1771507,
+    "positive": 1771517,
     "negative": 0,
     "genres": [
       "액션",
@@ -117,7 +117,7 @@
     "price_kr_formatted": "₩ 4,480",
     "price_kr_initial_formatted": "₩ 5,600",
     "discount": 20,
-    "positive": 964163,
+    "positive": 964233,
     "negative": 0,
     "genres": [
       "캐주얼",
@@ -259,7 +259,7 @@
     "price_kr_formatted": "₩ 21,600",
     "price_kr_initial_formatted": "₩ 27,000",
     "discount": 20,
-    "positive": 246578,
+    "positive": 246619,
     "negative": 0,
     "genres": [
       "인디",
@@ -330,7 +330,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1262811,
+    "positive": 1262817,
     "negative": 0,
     "genres": [
       "액션",
@@ -404,7 +404,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 441942,
+    "positive": 441975,
     "negative": 0,
     "genres": [
       "액션"
@@ -437,7 +437,7 @@
     "price_kr_formatted": "₩ 8,600",
     "price_kr_initial_formatted": "₩ 21,500",
     "discount": 60,
-    "positive": 705392,
+    "positive": 705415,
     "negative": 0,
     "genres": [
       "액션"
@@ -502,7 +502,7 @@
     "price_kr_formatted": "₩ 2,800",
     "price_kr_initial_formatted": "₩ 5,600",
     "discount": 50,
-    "positive": 625492,
+    "positive": 625555,
     "negative": 0,
     "genres": [
       "액션",
@@ -536,7 +536,7 @@
     "price_kr_formatted": "₩ 9,600",
     "price_kr_initial_formatted": "₩ 16,000",
     "discount": 40,
-    "positive": 913241,
+    "positive": 913331,
     "negative": 0,
     "genres": [
       "인디",
@@ -606,7 +606,7 @@
     "price_kr_formatted": "₩ 21,000",
     "price_kr_initial_formatted": "₩ 42,000",
     "discount": 50,
-    "positive": 1192543,
+    "positive": 1192626,
     "negative": 0,
     "genres": [
       "액션",
@@ -643,7 +643,7 @@
     "price_kr_formatted": "₩ 5,500",
     "price_kr_initial_formatted": "₩ 11,000",
     "discount": 50,
-    "positive": 1257024,
+    "positive": 1257067,
     "negative": 0,
     "genres": [
       "액션",
