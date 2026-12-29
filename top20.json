@@ -12,7 +12,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 5400030,
+    "positive": 5400352,
     "negative": 0,
     "genres": [
       "액션",
@@ -81,7 +81,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1771607,
+    "positive": 1771622,
     "negative": 0,
     "genres": [
       "액션",
@@ -117,7 +117,7 @@
     "price_kr_formatted": "₩ 4,480",
     "price_kr_initial_formatted": "₩ 5,600",
     "discount": 20,
-    "positive": 965021,
+    "positive": 965085,
     "negative": 0,
     "genres": [
       "캐주얼",
@@ -219,7 +219,7 @@
     "is_free": true,
     "desc_kr": "Run a budget airline in 1-6 player co-op. Check passports, load the bags, fly the route and keep the passengers fed while the jet catches fire around you. Take bribes, dodge storms and climb onto the roof mid-flight. Hit the quota or the whole crew is fired.",
     "release_date": "2026년 12월 11일",
-    "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734740/14b7375fa834789ce4dd65fcffc27264b78c251c/header.jpg?t=1798052584",
+    "header_img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734740/14b7375fa834789ce4dd65fcffc27264b78c251c/header.jpg?t=1798560409",
     "price_kr": 0,
     "price_kr_initial": 0,
     "price_kr_formatted": "",
@@ -237,12 +237,12 @@
     ],
     "metacritic": 0,
     "screenshots": [
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734740/b7491e09393be2ee762b4158c2e64f91254c2263/ss_b7491e09393be2ee762b4158c2e64f91254c2263.600x338.jpg?t=1798052584",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734740/40d5b74f1902cc6cbbe0e818d5e680af623e5636/ss_40d5b74f1902cc6cbbe0e818d5e680af623e5636.600x338.jpg?t=1798052584",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734740/35d5683f4c4a2cb3d32e7e7ecc294fc0ae004d9b/ss_35d5683f4c4a2cb3d32e7e7ecc294fc0ae004d9b.600x338.jpg?t=1798052584",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734740/fb3fc952921966e960c333302671b6c4389c00ff/ss_fb3fc952921966e960c333302671b6c4389c00ff.600x338.jpg?t=1798052584",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734740/a450356ac63682424cd3a632f5a8985ea8989c2b/ss_a450356ac63682424cd3a632f5a8985ea8989c2b.600x338.jpg?t=1798052584",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734740/a1e0285fc8890170dc26399689562e16f7f1b856/ss_a1e0285fc8890170dc26399689562e16f7f1b856.600x338.jpg?t=1798052584"
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734740/b7491e09393be2ee762b4158c2e64f91254c2263/ss_b7491e09393be2ee762b4158c2e64f91254c2263.600x338.jpg?t=1798560409",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734740/40d5b74f1902cc6cbbe0e818d5e680af623e5636/ss_40d5b74f1902cc6cbbe0e818d5e680af623e5636.600x338.jpg?t=1798560409",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734740/35d5683f4c4a2cb3d32e7e7ecc294fc0ae004d9b/ss_35d5683f4c4a2cb3d32e7e7ecc294fc0ae004d9b.600x338.jpg?t=1798560409",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734740/fb3fc952921966e960c333302671b6c4389c00ff/ss_fb3fc952921966e960c333302671b6c4389c00ff.600x338.jpg?t=1798560409",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734740/a450356ac63682424cd3a632f5a8985ea8989c2b/ss_a450356ac63682424cd3a632f5a8985ea8989c2b.600x338.jpg?t=1798560409",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734740/a1e0285fc8890170dc26399689562e16f7f1b856/ss_a1e0285fc8890170dc26399689562e16f7f1b856.600x338.jpg?t=1798560409"
     ],
     "pc_requirements": {
       "minimum": "<strong>최소:</strong><br><ul class=\"bb_ul\"><li><strong>운영 체제:</strong> Windows 10<br></li><li><strong>프로세서:</strong> Core i5-8400 / Ryzen 3 1300<br></li><li><strong>메모리:</strong> 8 GB RAM<br></li><li><strong>그래픽:</strong> GeForce GTX 1060 / Radeon RX 580<br></li><li><strong>DirectX:</strong> 버전 11<br></li><li><strong>저장 공간:</strong> 4 GB 사용 가능 공간</li></ul>",
@@ -297,7 +297,7 @@
     "price_kr_formatted": "₩ 21,600",
     "price_kr_initial_formatted": "₩ 27,000",
     "discount": 20,
-    "positive": 247224,
+    "positive": 247258,
     "negative": 0,
     "genres": [
       "인디",
@@ -332,7 +332,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 1263190,
+    "positive": 1263202,
     "negative": 0,
     "genres": [
       "액션",
@@ -442,7 +442,7 @@
     "price_kr_formatted": "",
     "price_kr_initial_formatted": "",
     "discount": 0,
-    "positive": 442525,
+    "positive": 442559,
     "negative": 0,
     "genres": [
       "액션"
@@ -475,7 +475,7 @@
     "price_kr_formatted": "₩ 8,600",
     "price_kr_initial_formatted": "₩ 21,500",
     "discount": 60,
-    "positive": 705926,
+    "positive": 705958,
     "negative": 0,
     "genres": [
       "액션"
@@ -508,7 +508,7 @@
     "price_kr_formatted": "₩ 5,500",
     "price_kr_initial_formatted": "₩ 11,000",
     "discount": 50,
-    "positive": 1257957,
+    "positive": 1258010,
     "negative": 0,
     "genres": [
       "액션",
@@ -544,7 +544,7 @@
     "price_kr_formatted": "₩ 9,600",
     "price_kr_initial_formatted": "₩ 16,000",
     "discount": 40,
-    "positive": 914500,
+    "positive": 914595,
     "negative": 0,
     "genres": [
       "인디",
@@ -579,7 +579,7 @@
     "price_kr_formatted": "₩ 2,800",
     "price_kr_initial_formatted": "₩ 5,600",
     "discount": 50,
-    "positive": 626808,
+    "positive": 626883,
     "negative": 0,
     "genres": [
       "액션",
@@ -613,7 +613,7 @@
     "price_kr_formatted": "₩ 21,000",
     "price_kr_initial_formatted": "₩ 42,000",
     "discount": 50,
-    "positive": 1193867,
+    "positive": 1193967,
     "negative": 0,
     "genres": [
       "액션",
